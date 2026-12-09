@@ -4,7 +4,7 @@ Code for the single-cell RNA-seq (scRNA-seq) analysis in:
 
 > Prado, M. A.\*, Seguinot, B. O., Jiang, S., Wu, Q. C., Schmidt, P. J., *et al.*, Klein, A. M., Fleming, M. D.\* & Finley, D.\*
 > **Programmed elimination of RNA-regulatory systems during erythroid differentiation.**
-> *Nature* (2025). DOI: *to be added on publication*
+> *Nature* (2027). DOI: *to be added on publication*
 
 Mouse bone marrow scRNA-seq (10x Genomics) compares a *Ube2h*<sup>fl/fl</sup> (WT) mouse with a *Ube2h*<sup>fl/fl</sup> *EpoR-Cre* (*Ube2h* cKO) mouse. The notebooks here cover:
 - quality control and annotation of cell states along erythroid differentiation;
