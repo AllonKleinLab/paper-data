@@ -16,7 +16,7 @@ They make **Fig. 2c, d, f**, **Extended Data Fig. 4a–q** and **Extended Data F
 
 | Resource | Link |
 |---|---|
-| Paper | *Nature* (2025), DOI to be added |
+| Paper | *Nature* (2027), DOI to be added |
 | This code | https://github.com/AllonKleinLab/paper-data/tree/master/Prado_et_al_2025 |
 | Raw sequencing data and count matrices | GEO [GSE261601](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261601) |
 | Interactive viewer (SPRING) | [kleintools.hms.harvard.edu](https://kleintools.hms.harvard.edu/tools/springViewer_1_6_dev.html?client_datasets/Finley_Data/Finley_Data) |
