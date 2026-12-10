@@ -65,10 +65,6 @@ Each notebook starts with a markdown cell describing its input, steps and output
 ### Notes on the notebooks
 - **Notebooks 1–4 and 8** were cleaned for this release: their paths point to a data folder (`data_dir`), and each writes new files with a `_rerun` suffix so the original files are not overwritten.
 - **Notebooks 5, 6, 7 and 9** are the notebooks that made the published figures. They were annotated with markdown and comments, but their code and outputs are unchanged. Their file paths point to the computers they were run on (the O2 cluster at Harvard Medical School, or a laptop), so set the paths to your copy of the data before rerunning them.
-- **Changes not in the code.** Comparing the input and output files of notebook 6 shows three steps whose cells are no longer in the notebook. All are described in its first cell:
-  - the 60 WT Retic-0 cells were relabelled Retic-1;
-  - one WT cell was relabelled from EBI to Non-Erythroid;
-  - 9 cKO cells with an *Ambiguous* transferred label were removed (2,831 → 2,822 cKO cells).
 - **Doublets.** Scrublet doublet scores are recorded (`obs['doublet_score']`), but doublets were not removed from the final dataset.
 - **Run order:** notebook 8 must run before notebook 9.
 
@@ -91,7 +87,6 @@ GitHub cannot store files larger than 100 MB, so the final processed dataset is 
 - **Notebook 5's ED4g–h box plots** read `250101wt_adata.h5ad`. This is the WT subset of the combined file (identical cells, UMAP, cell states, QC metrics and expression values), so you can make it with `adata[adata.obs.Genotype == 'WT']`.
 - **The preprocessing (notebooks 1–6)** is included as a record of how the dataset was made. It can be started from the Cell Ranger matrices on GEO. The intermediate files are not deposited, and the Leiden clustering and UMAP steps do not reproduce exactly on other computers. The final cell state of every cell is in `data/curated_cell_annotations.csv`.
 
-The processed file on GEO (`240313_intron_included_Adata.h5ad`, 5,191 cells) was made from counts that include intronic reads. The figures use the intron-excluded data above (`250101_combined_adata.h5ad`, 5,182 cells).
 
 ### External reference files
 | File | Used in | Source |
